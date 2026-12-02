@@ -60,3 +60,6 @@ Evidence: update_environment result: "updated":true, "network_after":{"type":"un
 To revert the environment later: set network back to limited with hosts www.youtube.com, youtube.com, d8j0ntlcm91z4.cloudfront.net, media.flora.ai.
 Judge: not invoked
 Next: verification pass — five workers re-fetch every logged URL and replace search renderings with verbatim page excerpts.
+
+## Standing instruction — 2026-12-02T15:31:59Z
+User instruction: "Make sure to revert to restricted access after the research is done." After the citation re-fetch check and judge are complete, propose reverting the Default environment to limited network access with hosts www.youtube.com, youtube.com, d8j0ntlcm91z4.cloudfront.net, media.flora.ai (package managers and MCP servers allowed, as before). [VERIFIED — user message this session]
