@@ -69,3 +69,10 @@ Action: Section A verification worker returned; research/notes/A-corporate.md ov
 Evidence: Worker A report: 32 opened sources with string-checked verbatim excerpts, fetched by curl/Playwright (WebFetch cannot resolve hosts in this session); PDF excerpts match default pdftotext output. File check: 71 source rows starting "| A-"; 37 lines containing "VERIFIED]". [VERIFIED — worker report and grep this session]
 Judge: not invoked
 Next: await workers B–E, then synthesise report and source log.
+
+## Iteration 9 — 2026-12-02T15:42:56Z
+Action: Section B verification worker returned; research/notes/B-fleet.md overwritten with sources opened this run.
+Evidence: Worker B report: 57 source rows from pages/PDFs opened, each excerpt script-matched (whitespace-normalised) against fetched text. Verdict on the 3,500-truck claim: NOT VERIFIABLE FROM PUBLIC SOURCES. Quotes relied on: "MRS Logistic involves a fleet or over 5,000 dedicated trucks, 2 company owned terminals and 14 JV terminals across West Africa." (MRS Holdings site); "an efficient fleet of some 1300 tanker trucks" (MRS Oil Nigeria Plc site); "MRS Oil with 305 trucks" (BusinessDay, 12 Aug 2025); "all the CNG-powered trucks he brought in for fuel delivery were bought under MRS" (analyst quoted by The Africa Report, 23 Sep 2025). File check: 57 rows starting "| B-". [VERIFIED — worker report and grep this session]
+Note: iteration cap is 10. Remaining planned steps (collect C–E, write report, citation check, judge) will be journalled as iteration 10; if the judge fails any criterion the cap triggers a pause report.
+Judge: not invoked
+Next: await workers C–E.
