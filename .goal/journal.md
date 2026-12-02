@@ -63,3 +63,9 @@ Next: verification pass — five workers re-fetch every logged URL and replace s
 
 ## Standing instruction — 2026-12-02T15:31:59Z
 User instruction: "Make sure to revert to restricted access after the research is done." After the citation re-fetch check and judge are complete, propose reverting the Default environment to limited network access with hosts www.youtube.com, youtube.com, d8j0ntlcm91z4.cloudfront.net, media.flora.ai (package managers and MCP servers allowed, as before). [VERIFIED — user message this session]
+
+## Iteration 8 — 2026-12-02T15:40:34Z
+Action: Section A verification worker returned; research/notes/A-corporate.md overwritten with sources opened this run.
+Evidence: Worker A report: 32 opened sources with string-checked verbatim excerpts, fetched by curl/Playwright (WebFetch cannot resolve hosts in this session); PDF excerpts match default pdftotext output. File check: 71 source rows starting "| A-"; 37 lines containing "VERIFIED]". [VERIFIED — worker report and grep this session]
+Judge: not invoked
+Next: await workers B–E, then synthesise report and source log.
