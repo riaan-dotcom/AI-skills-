@@ -76,3 +76,23 @@ Evidence: Worker B report: 57 source rows from pages/PDFs opened, each excerpt s
 Note: iteration cap is 10. Remaining planned steps (collect C–E, write report, citation check, judge) will be journalled as iteration 10; if the judge fails any criterion the cap triggers a pause report.
 Judge: not invoked
 Next: await workers C–E.
+
+## Iteration 10 — 2026-12-02T15:54:34Z
+Action: Workers C, D and E returned (all sources opened this run). Built research/mrs-source-log.md by script from the five notes files. Wrote research/mrs-fleet-research-report.md. Ran a citation-existence check, an untagged-figure scan of sections A–B, and an independent 10-citation re-fetch by a separate worker.
+Evidence:
+- Criterion 1, prompt headings: 5 numbered sections — ## 1. Role and objective;## 2. Client-supplied inputs (treat as unverified until sourced);## 3. Evidence rules (non-negotiable);## 4. Research questions;## 5. Output format; research-question groups: 7
+- Criterion 2, report part headings (grep '^## '): ## 1. Access disclosure;## 2. Executive summary;## 3. Findings by research section;## 4. What we know, what we infer, what we do not know;## 5. Loss model;## 6. Loss vectors mapped to controls;## 7. Vendor landscape;## 8. Risk register;## 9. Discovery questions and data request;## 10. Source log;
+- Criterion 3, source log: 437 rows; rows with non-http URL: 0; rows with fewer than 7 columns: 0; rows with access date 2026-12-02: 437; rows with empty publisher/date/excerpt cell: 0
+- Criterion 4a, citation existence: script found 176 distinct citations in the report, 0 missing from the source log. Known limit: figures from the body of MON's annual reports cite the document's first log row (A/A-2a, A/A-3a, A/A-4a, A/A-5a), whose excerpt identifies the document rather than the figure; stated in the report's reading notes.
+- Criterion 4b, re-fetch: sample of 10 drawn with random.seed(20261202) from the 176 cited rows (.goal/citation-sample.md): B/B-4, E/E-30a, C/D-1, A/A-2c, A/A-27b, D/D-38a, B/B-37a, D/D-63, C/C-6, D/D-25b. Independent worker transcript in .goal/citation-check.md; totals line verbatim: "MATCH: 10 / 10; NO MATCH: 0; UNREACHABLE: 0". Worker note: the check confirms excerpts are on the live pages; it does not check that each excerpt supports its claim.
+- Criterion 5, verdict line: **Verdict on "MRS has around 3,500 trucks": NOT VERIFIABLE FROM PUBLIC SOURCES.** No source opened gives 3,500, 3,600 or 4,000 trucks for any MRS entity, and none gives a count of gas-powered trucks owned or operated by an MRS entity.
+- Criterion 6, untagged-figure scan of report sections A–B (lines containing a digit and no tag, excluding headings): only hit was the financial table header row "| Line | FY2021 | FY2023 | FY2024 | FY2025 | Tag and source |".
+- Criterion 7, loss model: heading "## 5. Loss model"; formula line present: 1; low/base/high inputs table rows: 6
+- Criterion 8, loss-vector rows in part 6: 18
+- Criterion 9, vendor rows in part 7: 18; rows carrying a source-log citation: 18
+- Criterion 10, numbered discovery questions in part 9: 30
+- Criterion 11, git: latest commits — 71a8a71 Add independent citation check transcript;a243b4d Add MRS research report and source log;c1bbc9c Section E solutions: verified sources; push output: To https://github.com/riaan-dotcom/AI-skills-
+   a243b4d..71a8a71  claude/mrs-fleet-research-1u2n5w -> claude/mrs-fleet-research-1u2n5w ; git status -sb: ## claude/mrs-fleet-research-1u2n5w...origin/claude/mrs-fleet-research-1u2n5w
+Artefact manifest: research/mrs-research-prompt.md; research/mrs-fleet-research-report.md; research/mrs-source-log.md; research/notes/A-corporate.md, B-fleet.md, C-shrinkage.md, D-regulatory.md, E-solutions.md; .goal/contract.md; .goal/citation-sample.md; .goal/citation-check.md.
+Judge: pending (invoked next; verdict appended below)
+Next: judge; then propose reverting network access per user instruction.
