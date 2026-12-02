@@ -259,7 +259,11 @@ See part 9.
 
 ## 5. Loss model
 
-**Status.** [MODELLED] on [UNVERIFIED] and assumed inputs. Only load size and price are sourced. The truck count and loss per trip are the client's meeting claims. Trips per truck is an assumption because no source was found. Treat the output as a way to size the question, not as an estimate of MRS's loss.
+Two losses are modelled separately because they differ in owner, size and control: cargo taken from the tanker (stream 1) and fuel siphoned from the truck's own tank (stream 2).
+
+**Status of stream 1.** [MODELLED] on [UNVERIFIED] and assumed inputs. Only load size and price are sourced. The truck count and loss per trip are the client's meeting claims. Trips per truck is an assumption because no source was found. Treat the output as a way to size the question, not as an estimate of MRS's loss.
+
+### Stream 1: cargo taken from the tanker
 
 **Formula.** Monthly loss (₦) = trucks × trips per truck per month × share of trips affected × litres lost per affected trip × price per litre.
 
@@ -289,7 +293,34 @@ Arithmetic, base case: 3,600 × 4 = 14,400 trips; × 0.5 = 7,200 affected; × 35
 - The base-case loss rate of 0.39% sits inside the Zambian import tolerance of 0.5% for petrol [C/C-41]. Part of any measured loss will be legitimate temperature and evaporation effects.
 - [MODELLED] MON-only cross-check: 643.44 million litres [VERIFIED] [A/A-2m] ÷ 45,000 = 14,299 loads a year; × 50% × 350 L × ₦1,280 = ₦3.2bn a year, against MON's FY2025 profit after tax of ₦5.87bn [A/A-2a]. If the claimed loss rate applied to MON's own volume it would be material to its earnings.
 
-**Own-tank fuel.** A diesel truck was said to burn 900 litres from Lagos to Abuja [C/C-77, SINGLE-SOURCE, stale], worth ₦1.60m–₦1.66m at late-2026 diesel prices (900 × 1,780; 900 × 1,840) [C/C-52b2, C/C-62]. Vendor figures for theft from running tanks (20–30 litres a truck a week in Kenya [C/C-34]) are promotional. No model is built for gas trucks because no fuel-fraud evidence was found.
+### Stream 2: fuel siphoned from the truck's own tank
+
+This is a separate loss from the cargo loss modelled above. The table above covers only product taken from the tanker's load.
+
+**Status.** [MODELLED] on a [PROMOTIONAL] comparator. No figure for MRS was given in the meeting or found in public. The theft rate is a Kenyan tracking vendor's figure and is used only as a placeholder.
+
+**Formula.** Monthly loss (₦) = diesel trucks × litres siphoned per truck per week × 52 ÷ 12 × diesel price per litre.
+
+| Input | Low | High | Tag | Source |
+|---|---|---|---|---|
+| Litres siphoned per truck per week | 20 | 30 | [PROMOTIONAL], stale (Kenya, 2018) | [C/C-34] |
+| Diesel price per litre (Lagos, late 2026) | ₦1,780 | ₦1,840 | [SINGLE-SOURCE] | [C/C-52b2, C/C-62] |
+| Diesel trucks | unknown | unknown | [DATA UNAVAILABLE] — the diesel and gas split of the fleet is not known | — |
+
+| Result | Low | High |
+|---|---|---|
+| Loss per diesel truck per week | ₦35,600 | ₦55,200 |
+| Loss per diesel truck per month | ₦154,267 | ₦239,200 |
+| Fleet loss per month if all 3,600 trucks ran on diesel (upper bound) | ₦0.56bn | ₦0.86bn |
+
+Arithmetic: 20 × 1,780 = 35,600; 30 × 1,840 = 55,200; × 52 ÷ 12 gives 154,267 and 239,200; × 3,600 gives ₦555.4m and ₦861.1m.
+
+- [VERIFIED] MON's audited "own truck diesel use" was ₦1,419.4m in FY2025 [A/A-2n]. That is the size of MON's own running-fuel bill, not a loss figure.
+- [SINGLE-SOURCE, stale] A diesel truck was said to burn 900 litres from Lagos to Abuja [C/C-77], worth ₦1.60m–₦1.66m at late-2026 diesel prices (900 × 1,780; 900 × 1,840) [C/C-52b2, C/C-62].
+- [INFERRED] Gas-only trucks have no diesel tank to siphon, so this stream applies only to the diesel trucks in the fleet. For gas trucks the risk moves to the refuelling transaction, for which no evidence was found.
+- [MODELLED] On these inputs, cargo loss per truck (₦896,000 a month, base case) is roughly four to six times the own-tank loss per diesel truck (896,000 ÷ 239,200 = 3.7; 896,000 ÷ 154,267 = 5.8). Both rest on unverified inputs.
+
+**What closes this stream.** Fuel issued per truck against distance run, the diesel and gas split, and any fuel-shortage records.
 
 **Payback.** Not computed. No public price exists for the cargo-security hardware. At the base case, loss per truck is about ₦10.75m a year (₦896,000 × 12), so the per-truck cost that pays back in a year scales with the share of loss actually removed: 30% removed would be worth about ₦3.2m a truck a year.
 

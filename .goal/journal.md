@@ -110,3 +110,6 @@ Correction pass, if authorised: (1) date D/D-55 and E/E-71 from the log itself; 
 ## Post-pause deliverables — 2026-12-02T16:00:36Z
 User request (new, mid-session): "Give me the report here (docx) and prepare a short summary and 2-3 slide presentation". This is formatting of existing work, not a correction pass; the goal remains paused with criterion 3 failing.
 Actions: (1) no-network corrections to the report before conversion: citation swaps to B/B-18, C/C-52b2 and C/C-67, low case stated as "one in three", tags added to the executive summary fleet figures and the MON cross-check, and a "Verification status" note listing the judge's known weaknesses; (2) deliverables/MRS-fleet-research-report.docx via pandoc (8 tables); (3) deliverables/MRS-research-summary.md; (4) three-slide deck published as a private artifact, https://claude.ai/artifact/E1iQkMBzCj27FQAXoKEBq7.
+
+## Deliverable revision — 2026-12-02T16:03:34Z
+User feedback: deck figures must separate fuel lost from the tanker (cargo) from fuel siphoned from the truck's own tank. Reworked slide 2 into two streams; split report part 5 into stream 1 (cargo) and stream 2 (own tank, modelled on a promotional Kenyan comparator C/C-34 and diesel prices C/C-52b2, C/C-62); updated summary and regenerated the Word file. Goal remains paused on criterion 3.

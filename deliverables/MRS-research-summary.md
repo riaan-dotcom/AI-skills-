@@ -13,10 +13,13 @@
 - MRS already has on-board tracking and a transport app. The gap is cargo integrity.
 - Locks alone failed in the one independently reported case (Nepal).
 
-**Size of the claimed loss:** 200–500 litres per affected trip (the meeting's claim, unverified) is 0.44%–1.11% of a 45,000-litre load. A model on those claims and an assumed four trips a month gives about ₦3.2bn a month for 3,600 trucks. It sizes the question; it is not an estimate.
+**Two separate losses**
+- **Cargo taken from the tanker:** 200–500 litres per affected trip (the meeting's claim, unverified) is 0.44%–1.11% of a 45,000-litre load, or ₦250,000–655,000 per affected trip. A model on those claims and an assumed four trips a month gives about ₦3.2bn a month for 3,600 trucks.
+- **Fuel siphoned from the truck's own tank:** no MRS figure exists. Using a Kenyan vendor's 20–30 litres per truck per week as a placeholder gives ₦36,000–55,000 per diesel truck per week, or ₦0.56–0.86bn a month only if all 3,600 trucks ran on diesel. Gas-powered trucks have no diesel tank to siphon.
+- Both size the question; neither is an estimate of MRS's loss.
 
 **Main risks:** unclear counterparty; a US court allowed enforcement of an arbitration award against MRS Holdings in December 2024; the tanker drivers' union fought the gas-truck programme in September 2025; no public hardware prices.
 
-**Next steps:** confirm the owning and contracting entity; measure a baseline of loaded against received litres; obtain vendor quotes for certified hardware.
+**Next steps:** confirm the owning and contracting entity; measure two baselines (cargo loaded against received; truck fuel issued against distance); obtain vendor quotes for certified hardware.
 
 **Confidence:** 437 sources opened and quoted. An independent review passed 10 of 11 checks; the failure was missing publication dates on some sources. Some figures were read from documents but are not individually excerpted in the source log; the report lists them.
