@@ -1,6 +1,6 @@
 {
  "goal": "MRS tanker fleet and fuel-shrinkage research",
- "status": "paused",
+ "status": "in_progress",
  "iteration": 6,
  "iteration_cap": 10,
  "confirmed_at": "2026-12-02T15:05:10Z",
@@ -18,7 +18,7 @@
   "11": "pending"
  },
  "branch": "claude/mrs-fleet-research-1u2n5w",
- "resume": "See PAUSE REPORT in .goal/journal.md",
+ "resume": "Verification pass over research/notes/*.md running",
  "paused_at": "2026-12-02T15:14:58Z",
  "pause_reason": "network policy blocks all source pages; criteria 3 and 4 unverifiable"
 }

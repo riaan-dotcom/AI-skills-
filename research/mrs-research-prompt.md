@@ -23,6 +23,22 @@ be asked.
   shrinkage from tankers and truck fuel tanks. [UNVERIFIED — scope, buyer entity
   and procurement route not yet defined]
 
+- Client meeting recording, 2 December 2026 (Otter, "Vehicle Tracking and Logistics
+  Solutions", https://otter.ai/u/J-ApTfuEAYSRF1RNCZL8ou_Vr1Q). The client confirms the
+  company discussed is MRS (the speaker said "RMS"). Statements made in the meeting,
+  all [UNVERIFIED — second-hand, one speaker]:
+  - "They they bought 4000 truck drivers, and now they they've broken them down to
+    3600 ... they're waiting for another 400 trucks."
+  - "So the 3500 trucks. How old are they?" / "Some of them are new. They're CNG.
+    Yeah, CNG trucks."
+  - "they move between 200 to 500 meters every second trip, every third trip,
+    sometimes every trip" (taken to mean litres lost per trip).
+  - "they don't only steal diesel out of the tanker, but they also steal diesel out
+    of the tank"; "Sometimes they put water".
+  Research must test whether this fleet is the gas-powered (CNG) truck programme
+  publicly associated with Dangote refinery and MRS-linked entities, and which legal
+  entity owns the trucks and employs the drivers.
+
 Test the 3,500 figure explicitly. Determine whether it refers to owned trucks,
 owned plus contracted/third-party transporters, a planned figure (e.g. an
 announced order such as CNG trucks), or a different group entity altogether.
