@@ -29,3 +29,9 @@ Action: Section B worker returned; notes saved to research/notes/B-fleet.md.
 Evidence: Worker B report: all WebFetch calls failed with DNS errors; 36 sources, all SNIPPET-ONLY, zero [VERIFIED]. Provisional verdict on the 3,500-truck claim from search renderings only: NOT VERIFIABLE FROM PUBLIC SOURCES; other figures seen (unread pages): "over 5,000 dedicated trucks" (MRS Holdings site), "some 1300 tanker trucks" (MRS Oil Nigeria Plc site), "MRS Oil with 305 trucks" (BusinessDay, c. Aug 2025). [UNVERIFIED — search renderings, pages not opened]
 Judge: not invoked
 Next: unchanged — halted on network access; workers C–E still running.
+
+## Iteration 4 — 2026-12-02T15:13:01Z
+Action: Section C worker returned; notes saved to research/notes/C-shrinkage.md.
+Evidence: Worker C report: WebFetch "getaddrinfo ENOTFOUND" on seven hosts (nairametrics.com, tribuneonlineng.com, allafrica.com, www.erb.org.zm, microdata.nigerianstat.gov.ng, guardian.ng, en.wikipedia.org); 83 sources, all SNIPPET-ONLY, zero [VERIFIED]; six rows flagged for uncertain quote-to-URL attribution. No MRS-specific loss figure found; no Nigerian road-tanker transit-loss tolerance found; trips-per-month and haul-distance inputs for the loss model not found. [UNVERIFIED — search renderings, pages not opened]
+Judge: not invoked
+Next: unchanged — halted on network access; workers D and E still running.
