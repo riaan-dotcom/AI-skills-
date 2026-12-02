@@ -41,3 +41,15 @@ Action: Section E worker returned; notes saved to research/notes/E-solutions.md.
 Evidence: Worker E report: WebFetch failed on 8/8 hosts ("getaddrinfo ENOTFOUND"), curl proxy 403; about 65 sources, all SNIPPET-ONLY, zero [VERIFIED]; 35 vendor rows; no MRS telematics or e-seal incumbent found; no independent before/after loss study for a road-tanker fleet found. [UNVERIFIED — search renderings, pages not opened]
 Judge: not invoked
 Next: unchanged — halted on network access; worker D still running.
+
+## Iteration 6 — 2026-12-02T15:14:58Z
+Action: Section D worker returned; notes saved to research/notes/D-regulatory.md. All five workers complete. Re-tested network.
+Evidence: Worker D report: WebFetch failed for nairametrics.com, businessday.ng, www.nmdpra.gov.ng, ndpc.gov.ng, www.channelstv.com, allafrica.com; 87 sources, all SNIPPET-ONLY; the worker's own request for an environment allowing 20 hosts was also rejected. Re-test: `curl -m 15 https://nairametrics.com/` returned http_code 000. Notes on disk: A-corporate.md 33946 B, B-fleet.md 29570 B, C-shrinkage.md 53853 B, D-regulatory.md 40691 B, E-solutions.md 52758 B. [VERIFIED — command output this session]
+Judge: not invoked (no criterion plausibly complete beyond criterion 1)
+Next: PAUSE — see pause report below.
+
+## PAUSE REPORT — 2026-12-02T15:14:58Z
+Halt condition: criteria 3 and 4 are unverifiable under the current network policy (no source page can be opened or re-fetched).
+State: iteration 6 of 10. Criterion 1 (prompt) believed met, not yet judged. Criteria 2–10 not started: the report is deliberately not written, because every available fact is a search-engine rendering and the contract and the user's integrity protocol forbid presenting those as findings. Criterion 11 partially met (all work so far is pushed).
+Artefacts: research/mrs-research-prompt.md; research/notes/A-corporate.md, B-fleet.md, C-shrinkage.md, D-regulatory.md, E-solutions.md (about 320 source rows in total, all SNIPPET-ONLY leads).
+Resume instructions: (1) user widens Network access for the session's environment (settings: cloud environment menu > Edit); (2) confirm with `curl -m 15 -o /dev/null -w "%{http_code}" https://nairametrics.com/` returning 200; (3) re-fetch every URL in the five notes files top-down, replace renderings with verbatim page excerpts, upgrade or reject each tag; priority documents: MRS Oil Nigeria Plc 2025 annual report (NASD storage), FY2021–FY2024 audited statements (doclib.ngxgroup.com), mrsoilnigplc.net and www.mrsholdings.com fleet pages, BusinessDay MEMAN fleet list, Midstream and Downstream Petroleum Safety Regulations 2023; (4) write research/mrs-fleet-research-report.md and research/mrs-source-log.md; (5) run the 10-citation re-fetch with a separate worker, journal the transcript, invoke the judge.
