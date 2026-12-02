@@ -23,3 +23,9 @@ Evidence: Worker A report: WebFetch "getaddrinfo ENOTFOUND" and curl "CONNECT tu
 Consequence: no source page can be opened, so research/notes/A-corporate.md holds search-engine renderings only (51 rows, all SNIPPET-ONLY, zero [VERIFIED]). Criteria 3 and 4 cannot pass under the current network policy: excerpts are not verbatim page text and cannot be re-fetched.
 Judge: not invoked
 Next: HALT CONDITION (criterion unverifiable) once remaining workers B–E return. Resume needs the user to widen network access in the environment settings, then re-run the fetch pass over the URLs already logged in research/notes/.
+
+## Iteration 3 — 2026-12-02T15:11:35Z
+Action: Section B worker returned; notes saved to research/notes/B-fleet.md.
+Evidence: Worker B report: all WebFetch calls failed with DNS errors; 36 sources, all SNIPPET-ONLY, zero [VERIFIED]. Provisional verdict on the 3,500-truck claim from search renderings only: NOT VERIFIABLE FROM PUBLIC SOURCES; other figures seen (unread pages): "over 5,000 dedicated trucks" (MRS Holdings site), "some 1300 tanker trucks" (MRS Oil Nigeria Plc site), "MRS Oil with 305 trucks" (BusinessDay, c. Aug 2025). [UNVERIFIED — search renderings, pages not opened]
+Judge: not invoked
+Next: unchanged — halted on network access; workers C–E still running.
