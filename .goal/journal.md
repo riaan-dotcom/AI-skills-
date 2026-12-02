@@ -96,3 +96,13 @@ Evidence:
 Artefact manifest: research/mrs-research-prompt.md; research/mrs-fleet-research-report.md; research/mrs-source-log.md; research/notes/A-corporate.md, B-fleet.md, C-shrinkage.md, D-regulatory.md, E-solutions.md; .goal/contract.md; .goal/citation-sample.md; .goal/citation-check.md.
 Judge: pending (invoked next; verdict appended below)
 Next: judge; then propose reverting network access per user instruction.
+
+## Judge verdict and environment revert — 2026-12-02T15:58:32Z (iteration 10, continued)
+Judge: independent judge returned GOAL NOT COMPLETE. Criterion 3 FAIL (10 source-log rows have "n/c" or "not shown" in the publication-date cell; 55 more say "undated"). Criteria 1, 2, 5, 7, 8, 9, 10 PASS; 4 PASS on substituted evidence; 6 PASS on the A–B scan; 11 PASS with caveat. Full verdict and integrity concerns recorded in .goal/judge-verdict.md. Verdict is binding.
+Environment: per user instruction, Default environment reverted. update_environment result: "network_before":{"type":"unrestricted"}, "network_after":{"type":"limited","allow_mcp_servers":true,"allow_package_managers":true,"allowed_hosts":["www.youtube.com","youtube.com","d8j0ntlcm91z4.cloudfront.net","media.flora.ai"]}. [VERIFIED — tool output this session]
+
+## PAUSE REPORT — 2026-12-02T15:58:32Z
+Halt condition: iteration cap (10) reached with one criterion failing. No further pursuit without the user's decision.
+State: report, source log, notes, citation check and judge verdict are committed and pushed. 10 of 11 criteria pass; criterion 3 fails on publication dates.
+Decisions needed from the user: (a) raise the iteration cap to allow a correction pass; (b) accept or reject "undated" as a valid publication-date entry where the page shows no date; (c) accept or reject the delegated citation re-fetch as a substitute for the judge's own.
+Correction pass, if authorised: (1) date D/D-55 and E/E-71 from the log itself; re-open the other 8 "n/c" rows to find a date (needs network access again); (2) add excerpts or fix citations for the items in .goal/judge-verdict.md concerns 2 and 3 (needs network access for new excerpts; citation swaps to B/B-18, C/C-52b2, C/C-67 need none); (3) re-tag negative findings as author's reading; (4) tag MRS figures in the executive summary, part 4 and part 5; (5) state the low case as one-third; (6) re-run the judge.

@@ -1,25 +1,25 @@
 {
  "goal": "MRS tanker fleet and fuel-shrinkage research",
- "status": "in_progress",
- "iteration": 6,
+ "status": "paused",
+ "iteration": 10,
  "iteration_cap": 10,
  "confirmed_at": "2026-12-02T15:05:10Z",
  "criteria": {
-  "1": "believed met, unjudged",
-  "2": "pending",
-  "3": "pending",
-  "4": "pending",
-  "5": "pending",
-  "6": "pending",
-  "7": "pending",
-  "8": "pending",
-  "9": "pending",
-  "10": "pending",
-  "11": "pending"
+  "1": "pass",
+  "2": "pass",
+  "3": "fail",
+  "4": "pass",
+  "5": "pass",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "11": "pass"
  },
  "branch": "claude/mrs-fleet-research-1u2n5w",
- "resume": "Verification pass over research/notes/*.md running",
- "paused_at": "2026-12-02T15:14:58Z",
- "pause_reason": "network policy blocks all source pages; criteria 3 and 4 unverifiable",
- "on_completion": "Revert Default environment to limited network (4 original hosts) - user instruction"
+ "resume": "See last PAUSE REPORT in .goal/journal.md and .goal/judge-verdict.md",
+ "paused_at": "2026-12-02T15:58:32Z",
+ "pause_reason": "iteration cap reached; judge failed criterion 3 (publication dates)",
+ "on_completion": "done: environment reverted to limited"
 }
