@@ -23,6 +23,14 @@ Prepared 2 December 2026 from the prompt in `research/mrs-research-prompt.md`. P
 - Sites that refused automated access after two attempts: Vanguard, Punch, Bloomberg, S&P Global, SweetCrude, parts of AllAfrica and Leadership, RockEye and Hidden Brains (case studies said to concern MRS Holdings), MiX Telematics (Total case study), Energy Institute and the ADR text.
 - The client's Otter recording of 2 December 2026 was read in full. It is a client input, not a public source, and its statements are treated as [UNVERIFIED].
 
+**Verification status.** An independent judge reviewed this report against 11 agreed criteria on 2 December 2026. Ten passed. One failed: 10 rows in the source log have no confirmed publication date and 55 more are marked "undated". A separate checker re-fetched 10 randomly sampled citations and all 10 excerpts matched the live pages. That check shows the quotes exist; it does not show that each quote supports the claim it is attached to. The judge's spot-check found that most claims are supported by their logged excerpts, with these known weaknesses:
+
+- Figures taken from the body of MON's annual reports (the financial table, the 60% holding, the ₦1,079.9m disposal loss, the security officer's resignation date, the deputy managing director's appointment) were read from the documents but are not individually excerpted in the log.
+- Some figures are in the source but not in the logged excerpt: India's 0.6% threshold [C/C-43], Zambia's 0.5% and 0.3% [C/C-41], the $482 seal price [E/E-6], the ₦500,000 five-year licence [D/D-26], Law360's "$12m" [A/A-27a], the 2013 ₦2.6bn tanker scheme [B/B-7], the 150 million litres of storage [B/B-6], and client details for four vendors in part 7.
+- Negative findings tagged [VERIFIED] (for example "no numeric tolerance" and "MRS Transport does not appear as a related party") rest on the author's reading of the full documents, not on an excerpt.
+
+Treat those items as read-but-not-independently-re-checkable until a correction pass adds excerpts. Full detail is in `.goal/judge-verdict.md`.
+
 **Method limits.** Research ran in one day. Excerpts were string-matched by script against fetched text. Press reports of allegations are reported as allegations. Absence of a public report is not evidence that something does not happen.
 
 ---
@@ -32,7 +40,7 @@ Prepared 2 December 2026 from the prompt in `research/mrs-research-prompt.md`. P
 **Verdict on "MRS has around 3,500 trucks": NOT VERIFIABLE FROM PUBLIC SOURCES.** No source opened gives 3,500, 3,600 or 4,000 trucks for any MRS entity, and none gives a count of gas-powered trucks owned or operated by an MRS entity.
 
 1. **The fleet described to the client is most likely the Dangote refinery's gas-powered tanker fleet, run through an MRS-linked vehicle.** [INFERRED] The meeting described 4,000 bought, about 3,600 in hand, new and partly CNG. Dangote Petroleum Refinery announced 4,000 CNG tankers [D/D-38a]; about 1,000 were reported delivered by late September 2025 [B/B-40]. The link to MRS rests on one analyst ("bought under MRS" [B/B-10]), one business outlet ("logistics partner" [A/A-25a]) and union allegations [B/B-56]. Who holds title, who employs the drivers and who would sign a contract are not established.
-2. **MRS's own published fleet figures are different and old:** "over 5,000 dedicated trucks" across West Africa for the group [B/B-1], "some 1300 tanker trucks" for MON [B/B-3], and a press count of 305 trucks for MON in August 2025 [B/B-4].
+2. **MRS's own published fleet figures are different and old.** [VERIFIED as self-reported, stale] "over 5,000 dedicated trucks" across West Africa for the group [B/B-1] and "some 1300 tanker trucks" for MON [B/B-3]. [SINGLE-SOURCE] A press count gives MON 305 trucks in August 2025 [B/B-4].
 3. **MON is building an owned fleet and moving it to gas.** [VERIFIED] Automotive additions were ₦6.77bn in 2024 and ₦3.65bn in 2025, a new "own truck diesel use" cost appeared, and diesel trucks were sold to support a CNG fleet [A/A-2n, A/A-2o, B/B-37a, B/B-37d].
 4. **The shrinkage problem is real in Nigeria but unmeasured in public.** No MRS loss figure, no Nigerian transit-loss tolerance and no shrinkage line in MON's accounts were found. The strongest single item is Aliko Dangote's own statement that without seals "the drivers take some of it (fuel) as their own share" [C/E-2].
 5. **The client's claim of 200–500 litres per affected trip is 0.44%–1.11% of a 45,000-litre load** [MODELLED on an UNVERIFIED input], above the 0.1%–0.5% that comparator regulators allow [C/C-41] and inside the band India treats as penal [C/C-43].
@@ -93,7 +101,7 @@ Prepared 2 December 2026 from the prompt in `research/mrs-research-prompt.md`. P
 
 - [VERIFIED] MON's audited outlet count at end-2025 was about 85 company-owned and 477 third-party, roughly 562 in total; at end-2024 it was about 140 and 264 [A/A-2v, A/A-3a].
 - [VERIFIED as an undated group-site claim] MRS Holdings' site gives 586 outlets in Nigeria and about 900 across Africa [A/A-12, A/A-8].
-- [VERIFIED as a Dangote statement in two outlets] "over 2,000 MRS stations nationwide" in December 2025 [A/A-22, A/A-23]. This cannot be reconciled with MON's audited 562.
+- [VERIFIED as a Dangote statement in two outlets] "over 2,000 MRS stations nationwide" in December 2025 [A/A-22, B/B-18]. This cannot be reconciled with MON's audited 562.
 - [VERIFIED, stale] MON's site lists a 15 million litre-a-day loading terminal at Tin Can, a terminal at Apapa, 150 million litres of storage and a truck staging area at Isolo "for more than 1000 Trucks" [B/B-6, B/B-6a].
 - [VERIFIED] The group operates in Nigeria, Cameroon, Benin, Togo and Côte d'Ivoire [A/A-12, A/A-2f].
 
@@ -259,10 +267,10 @@ See part 9.
 |---|---|---|---|---|---|
 | Trucks in service | 3,600 | 3,600 | 3,600 | [UNVERIFIED] client meeting | Otter recording, 2 Dec 2026 |
 | Trips per truck per month | 2 | 4 | 6 | ASSUMPTION — [DATA UNAVAILABLE] | none found |
-| Share of trips affected | 33% | 50% | 100% | [UNVERIFIED] client meeting ("every second trip, every third trip, sometimes every trip") | Otter recording |
+| Share of trips affected | one in three | 50% | 100% | [UNVERIFIED] client meeting ("every second trip, every third trip, sometimes every trip") | Otter recording |
 | Litres lost per affected trip | 200 | 350 | 500 | [UNVERIFIED] client meeting (200–500); base is the midpoint | Otter recording |
 | Price per litre (petrol, ex-depot, Nov 2026) | ₦1,250 | ₦1,280 | ₦1,310 | [SINGLE-SOURCE] | [C/C-52b, C/C-52a] |
-| Load per trip (for the loss-rate check) | 45,000 L | 45,000 L | 45,000 L | [VERIFIED] | [D/D-11] |
+| Load per trip (for the loss-rate check) | 45,000 L | 45,000 L | 45,000 L | [VERIFIED] | [C/C-67, D/D-11] |
 
 | Result | Low | Base | High |
 |---|---|---|---|
@@ -279,9 +287,9 @@ Arithmetic, base case: 3,600 × 4 = 14,400 trips; × 0.5 = 7,200 affected; × 35
 
 - The high case moves 972 million litres a month (21,600 × 45,000). National petrol truck-out in 2023 was 20.22 billion litres [C/C-83], about 1.69 billion a month, so the high case equals 58% of national petrol volume and should be read as a ceiling.
 - The base-case loss rate of 0.39% sits inside the Zambian import tolerance of 0.5% for petrol [C/C-41]. Part of any measured loss will be legitimate temperature and evaporation effects.
-- MON-only cross-check: 643.44 million litres [A/A-2m] ÷ 45,000 = 14,299 loads a year; × 50% × 350 L × ₦1,280 = ₦3.2bn a year, against MON's FY2025 profit after tax of ₦5.87bn [A/A-2a]. If the claimed loss rate applied to MON's own volume it would be material to its earnings.
+- [MODELLED] MON-only cross-check: 643.44 million litres [VERIFIED] [A/A-2m] ÷ 45,000 = 14,299 loads a year; × 50% × 350 L × ₦1,280 = ₦3.2bn a year, against MON's FY2025 profit after tax of ₦5.87bn [A/A-2a]. If the claimed loss rate applied to MON's own volume it would be material to its earnings.
 
-**Own-tank fuel.** A diesel truck was said to burn 900 litres from Lagos to Abuja [C/C-77, SINGLE-SOURCE, stale], worth ₦1.60m–₦1.66m at late-2026 diesel prices (900 × 1,780; 900 × 1,840) [C/C-52b, C/C-62]. Vendor figures for theft from running tanks (20–30 litres a truck a week in Kenya [C/C-34]) are promotional. No model is built for gas trucks because no fuel-fraud evidence was found.
+**Own-tank fuel.** A diesel truck was said to burn 900 litres from Lagos to Abuja [C/C-77, SINGLE-SOURCE, stale], worth ₦1.60m–₦1.66m at late-2026 diesel prices (900 × 1,780; 900 × 1,840) [C/C-52b2, C/C-62]. Vendor figures for theft from running tanks (20–30 litres a truck a week in Kenya [C/C-34]) are promotional. No model is built for gas trucks because no fuel-fraud evidence was found.
 
 **Payback.** Not computed. No public price exists for the cargo-security hardware. At the base case, loss per truck is about ₦10.75m a year (₦896,000 × 12), so the per-truck cost that pays back in a year scales with the share of loss actually removed: 30% removed would be worth about ₦3.2m a truck a year.
 
